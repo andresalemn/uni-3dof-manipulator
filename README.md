@@ -6,7 +6,9 @@
 
 An end-to-end robotics project featuring a 3-Degree-of-Freedom (3-DOF) manipulator. This repository showcases the integration of **mathematical modeling**, **firmware development**, and **GUI design** to achieve precise spatial positioning and trajectory execution.
 
-> **Note:** This project gained significant recognition in the engineering community, reaching over **4 million views** on [tiktok](https://www.tiktok.com/@hec_moore/video/7308124947786829062?is_from_webapp=1&sender_device=pc&web_id=7610522802559845909) for its smooth execution and precise control.
+> **Note:** This project gained significant recognition in the engineering community, reaching over **4 million views** on [TikTok](https://www.tiktok.com/@hec_moore/video/7308124947786829062?is_from_webapp=1&sender_device=pc&web_id=7610522802559845909) for its smooth execution and precise control.
+> 
+> 📖 **Detailed Overview & Write-up:** For full mathematical derivations, system architecture diagrams, and hardware trade-off breakdowns, visit the [project page on my website](https://andresalemn.github.io/projects/uni-manipulator.html).
 
 ---
 
