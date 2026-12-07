@@ -1,10 +1,25 @@
 # 3-DOF Robotic Manipulator: Kinematic Modeling & Real-Time Control
 
-[![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
-[![Arduino](https://img.shields.io/badge/Arduino-Firmware-00979D.svg)](https://www.arduino.cc/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+<p align="center">
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.8+-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.8+"></a>
+  <a href="https://www.arduino.cc/"><img src="https://img.shields.io/badge/Arduino-Firmware-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino Firmware"></a>
+  <a href="https://numpy.org/"><img src="https://img.shields.io/badge/NumPy-Kinematics-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"></a>
+  <a href="https://github.com/petercorke/robotics-toolbox-python"><img src="https://img.shields.io/badge/Robotics_Toolbox-Peter_Corke-8B0000?style=flat-square" alt="Robotics Toolbox"></a>
+  <a href="https://github.com/TomSchimansky/CustomTkinter"><img src="https://img.shields.io/badge/CustomTkinter-GUI-1F6AA5?style=flat-square" alt="CustomTkinter"></a>
+  <img src="https://img.shields.io/badge/Status-Completed-3C9D5C?style=flat-square" alt="Completed">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-3C9D5C?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="License MIT"></a>
+</p>
 
 An end-to-end robotics project featuring a 3-Degree-of-Freedom (3-DOF) manipulator. This repository showcases the integration of **mathematical modeling**, **firmware development**, and **GUI design** to achieve precise spatial positioning and trajectory execution.
+
+<p align="center">
+  <a href="https://andresalemn.github.io/projects/uni-manipulator.html"><img src="images/badges/website.svg" alt="Read the full write-up on my website"></a>
+  <a href="https://www.tiktok.com/@hec_moore/video/7308124947786829062"><img src="images/badges/tiktok.svg" alt="Watch the demo on TikTok"></a>
+</p>
+
+<p align="center">
+  <img src="images/3dof-manipulator.jpg" width="60%" alt="Assembled 3-DOF robotic manipulator" />
+</p>
 
 > **Note:** This project gained significant recognition in the engineering community, reaching over **4 million views** on [TikTok](https://www.tiktok.com/@hec_moore/video/7308124947786829062?is_from_webapp=1&sender_device=pc&web_id=7610522802559845909) for its smooth execution and precise control.
 > 
@@ -121,6 +136,8 @@ Implemented geometric algorithms to generate a sequence of waypoints, allowing t
 
 ## 👥 Contributors
 
-*   **Andrés Alemán** - *Control Systems & Lead Programming* - [@andresalemn](https://github.com/andresalemn)
-*   **Héctor Moore** - *Mechanical Design & Assembly*
-*   **Ricardo Villanueva** - *Electronics & Testing*
+*   **Andrés Alemán** - *Control Systems & Firmware* - [@andresalemn](https://github.com/andresalemn)
+*   **Héctor Moore** - *GUI Development*
+*   **Ricardo Villanueva** - *Mechanical Design, CAD & Prototyping*
+
+**Shared work:** Kinematic modeling (Andrés & Héctor) · Electronics integration (Andrés & Ricardo)
